@@ -1,0 +1,12 @@
+{
+  "gateway_url": "http://127.0.0.1:3456",
+  "admin_password": "CHANGE_ME_ADMIN_PASSWORD",
+  "default_region": "us-east-1",
+  "browser_channel": "chrome",
+  "headless": false,
+  "concurrency": 3,
+  "login_timeout_sec": 90,
+  "delay_between_accounts_sec": 0.5,
+  "default_group": "",
+  "default_proxy": ""
+}

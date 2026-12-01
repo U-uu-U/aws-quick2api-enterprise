@@ -1,0 +1,4 @@
+# 每行一个企业号，支持 Tab 或空格分隔，# 开头为注释：
+# 格式：Quick账户名称  用户名  密码  [邮箱(可选)]  [独立代理(可选，如 http://user:pass@ip:port 或 socks5://ip:port)]
+# 示例：
+# your_account_name	your_username	your_password	user@example.com

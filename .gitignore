@@ -1,0 +1,34 @@
+# Dependencies & build output
+node_modules/
+dist/
+release-assets/
+updates/
+
+# Local secrets & runtime state (NEVER commit!)
+.env
+.env.*
+!.env.example
+gateway-keys.json
+gateway-keys.json.*
+usage-ledger.json
+usage-ledger.json.*
+request-traces.json
+request-traces.json.*
+pool-state.json
+pool-state.json.*
+model-access.json
+model-access.json.*
+admin-password.json
+account-identities.json
+admin-session.key
+*.key
+*.bak
+*.bak-*
+data/
+
+# Logs & OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+*-star
